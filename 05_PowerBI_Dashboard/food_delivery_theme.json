@@ -1,0 +1,35 @@
+{
+  "name": "Food Delivery Analytics",
+  "dataColors": ["#257DE0", "#F47230", "#00B894", "#F2A600", "#EE7FAC", "#008A17", "#6A4CE2", "#EC4647"],
+  "foreground": "#1F2A44",
+  "foregroundNeutralSecondary": "#5A6475",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F3F6FB",
+  "tableAccent": "#257DE0",
+  "good": "#008A17",
+  "neutral": "#F2A600",
+  "bad": "#EC4647",
+  "maximum": "#1F5FAF",
+  "center": "#9EC3F0",
+  "minimum": "#FFFFFF",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F2A44" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1F2A44" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 9, "color": "#5A6475" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#1F2A44" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#D0D7E2" } }, "radius": 8 }],
+        "dropShadow": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F3F6FB" } }, "transparency": 0 }]
+      }
+    }
+  }
+}

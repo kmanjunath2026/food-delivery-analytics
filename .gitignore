@@ -1,0 +1,14 @@
+# Helper / build files used to create the dashboards (not part of the portfolio)
+02_Excel_Analysis/Food_Delivery_Analysis.xlsx
+05_PowerBI_Dashboard/Food_Delivery_Dashboard.pbix
+05_PowerBI_Dashboard/Food_Delivery_Dashboard.pdf
+05_PowerBI_Dashboard/*.pbip
+05_PowerBI_Dashboard/*.Report/
+05_PowerBI_Dashboard/*.SemanticModel/
+05_PowerBI_Dashboard/make_pbir.py
+05_PowerBI_Dashboard/Food_Delivery_Model_Script.tmdl.txt
+05_PowerBI_Dashboard/layout_reference/
+05_PowerBI_Dashboard/.gitignore
+**/.pbi/
+.ipynb_checkpoints/
+__pycache__/

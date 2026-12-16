@@ -1,0 +1,104 @@
+branch_id,restaurant_name,branch_area,city,cuisine,food_type,price_category,avg_cost_for_two,avg_prep_time_min,opened_date
+BR001,Spice Route Biryani,HSR Layout,Bengaluru,Biryani,Non-Veg,Mid-Range,460,15.0,2022-12-30
+BR002,Spice Route Biryani,Whitefield,Bengaluru,Biryani,Non-Veg,Mid-Range,530,18.0,2022-11-28
+BR003,Spice Route Biryani,Banjara Hills,Hyderabad,Biryani,Non-Veg,Mid-Range,510,20.0,2021-07-16
+BR004,Spice Route Biryani,Anna Nagar,Chennai,Biryani,Non-Veg,Mid-Range,460,20.0,2020-04-15
+BR005,Spice Route Biryani,Hinjewadi,Pune,Biryani,Non-Veg,Mid-Range,540,17.0,2022-07-15
+BR006,Spice Route Biryani,Viman Nagar,Pune,Biryani,Non-Veg,Mid-Range,450,19.0,2019-11-27
+BR007,Spice Route Biryani,Thane,Mumbai,Biryani,Non-Veg,Mid-Range,480,16.0,2022-06-20
+BR008,Royal Biryani House,Madhapur,Hyderabad,Biryani,Non-Veg,Mid-Range,430,21.0,2019-08-09
+BR009,Royal Biryani House,Kukatpally,Hyderabad,Biryani,Non-Veg,Mid-Range,480,18.0,2019-06-15
+BR010,Royal Biryani House,Indiranagar,Bengaluru,Biryani,Non-Veg,Mid-Range,430,22.0,2021-12-18
+BR011,Royal Biryani House,HSR Layout,Bengaluru,Biryani,Non-Veg,Mid-Range,410,21.0,2019-08-26
+BR012,Royal Biryani House,Anna Nagar,Chennai,Biryani,Non-Veg,Mid-Range,450,19.0,2022-04-13
+BR013,Dosa Junction,Indiranagar,Bengaluru,South Indian,Veg,Budget,250,7.0,2019-07-14
+BR014,Dosa Junction,Anna Nagar,Chennai,South Indian,Veg,Budget,240,9.0,2021-07-30
+BR015,Dosa Junction,Adyar,Chennai,South Indian,Veg,Budget,240,10.0,2023-08-15
+BR016,Dosa Junction,Ameerpet,Hyderabad,South Indian,Veg,Budget,240,10.0,2021-01-08
+BR017,Dosa Junction,Hinjewadi,Pune,South Indian,Veg,Budget,260,9.0,2020-12-11
+BR018,Udupi Grand,Jayanagar,Bangalore,South Indian,Veg,Budget,200,7.0,2022-03-30
+BR019,Udupi Grand,Anna Nagar,Chennai,South Indian,Veg,Budget,200,10.0,2021-04-22
+BR020,Udupi Grand,Bandra,Mumbai,south indian,Veg,Budget,230,6.0,2023-06-20
+BR021,Andhra Ruchulu,Madhapur,Hyderabad,Andhra,Both,Mid-Range,430,14.0,2021-02-16
+BR022,Andhra Ruchulu,Marathahalli,Bengaluru,Andhra,Both,Mid-Range,380,14.0,2021-01-29
+BR023,Andhra Ruchulu,Jayanagar,Bengaluru,Andhra,Both,Mid-Range,380,17.0,2023-03-15
+BR024,Andhra Ruchulu,Indiranagar,Bengaluru,Andhra,Both,Mid-Range,370,13.0,2019-02-03
+BR025,Andhra Ruchulu,OMR,Chennai,Andhra,Both,Mid-Range,410,16.0,2021-12-04
+BR026,Andhra Ruchulu,Adyar,Chennai,Andhra,Both,Mid-Range,360,19.0,2019-05-24
+BR027,Chettinad Kitchen,Adyar,Chennai,Chettinad,Non-Veg,Mid-Range,490,16.0,2019-09-03
+BR028,Chettinad Kitchen,Whitefield,Bengaluru,Chettinad,Non-Veg,Mid-Range,520,15.0,2021-10-01
+BR029,Chettinad Kitchen ,Marathahalli,Bengaluru,Chettinad,Non-Veg,Mid-Range,440,21.0,2022-02-14
+BR030,Chettinad Kitchen,HSR Layout,Bengaluru,Chettinad ,Non-Veg,Mid-Range,490,13.0,2021-04-14
+BR031,Tandoori Nights,Marathahalli,Bengaluru,North Indian,Both,Mid-Range,540,,2020-07-17
+BR032,Tandoori Nights,Kothrud,pune,North Indian,Both,Mid-Range,510,18.0,2019-08-27
+BR033,Tandoori Nights,Baner,Pune,North Indian,Both,Mid-Range,570,19.0,2020-06-29
+BR034, Tandoori Nights ,Thane,Mumbai,North Indian,Both,Mid-Range,560,23.0,2020-06-10
+BR035,Tandoori Nights,Andheri,Mumbai,North Indian,Both,Mid-Range,530,21.0,2022-11-11
+BR036,Tandoori Nights,Kukatpally,Hyderabad,North Indian,Both,Mid-Range,600,20.0,2021-05-25
+BR037,Punjabi Dhaba Express,Viman Nagar,pune,North Indian,Both,Budget,380,18.0,2021-01-09
+BR038,Punjabi Dhaba Express,Thane,Mumbai,North Indian,Both,Budget,370,14.0,2021-06-01
+BR039,Punjabi Dhaba Express,Andheri,Mumbai,North Indian,Both,Budget,320,18.0,2020-10-07
+BR040,PUNJABI DHABA EXPRESS,Jayanagar,Bengaluru,North Indian,Both,Budget,330,14.0,2020-09-16
+BR041,Punjabi Dhaba Express,Marathahalli,Bengaluru,North Indian,Both,Budget,340,16.0,2021-10-15
+BR042,PUNJABI DHABA EXPRESS,Indiranagar,Bengaluru,North Indian,Both,Budget,350,15.0,2023-05-08
+BR043,Mughlai Darbar,Madhapur,Hyderabad,Mughlai,Non-Veg,Premium,830,18.0,2020-05-19
+BR044,Mughlai Darbar,Powai,Mumbai,Mughlai,Non-Veg,Premium,750,21.0,2019-02-12
+BR045,Mughlai Darbar,Jayanagar,Bangalore,Mughlai,Non-Veg,Premium,770,24.0,2021-05-14
+BR046,Mughlai Darbar,Whitefield,Bengaluru,Mughlai,Non-Veg,Premium,770,21.0,2022-01-31
+BR047,Wok Express,Whitefield,Bengaluru,Chinese,Both,Budget,320,12.0,2021-08-01
+BR048,Wok Express,Madhapur,Hyderabad,Chinese,Both,Budget,380,11.0,2023-07-01
+BR049,Wok Express,Adyar,Chennai,Chinese,Both,Budget,320,11.0,2022-08-27
+BR050,Wok Express,Kothrud,Pune,Chinese,Both,Budget,380,16.0,2021-06-21
+BR051,Wok Express,Viman Nagar,Pune,Chinese,Both,Budget,340,14.0,2019-07-13
+BR052,Wok Express,Thane,Mumbai,Chinese,Both,Budget,330,10.0,2022-11-30
+BR053,Wok Express,Bandra,Bombay,Chinese,Both,Budget,320,11.0,2022-10-20
+BR054,Dragon Bowl,Andheri,Mumbai,Chinese,Both,Mid-Range,460,16.0,2022-11-02
+BR055,Dragon Bowl,Kothrud,Pune,Chinese,Both,Mid-Range,460,14.0,2020-04-29
+BR056,Dragon Bowl,Indiranagar,Bangalore,Chinese,Both,Mid-Range,510,16.0,2019-10-24
+BR057,Pizza Hub,Jayanagar,Bengaluru,Pizza,Both,Mid-Range,650,15.0,2020-06-24
+BR058,Pizza Hub,Banjara Hills,Hyderabad,Pizza,Both,Mid-Range,570,,2019-11-05
+BR059,Pizza Hub,Velachery,Chennai,Pizza,Both,Mid-Range,640,17.0,2019-03-25
+BR060,Pizza Hub,Hinjewadi,Pune,Pizza,Both,Mid-Range,660,15.0,2022-12-05
+BR061,Pizza Hub,Kothrud,Pune,Pizza,Both,Mid-Range,620,15.0,2022-06-10
+BR062,Pizza Hub,Andheri,Mumbai,Pizza,Both,Mid-Range,640,11.0,2022-08-26
+BR063,Burger Barn,Marathahalli,Bengaluru,Burgers,Both,Budget,400,12.0,2021-10-24
+BR064,Burger Barn,Indiranagar,Bengaluru,Burgers,Both,Budget,390,10.0,2020-01-31
+BR065,Burger Barn,Madhapur,Hyderabad,Burgers,Both,Budget,440,12.0,2022-03-11
+BR066,Burger Barn,Baner,pune,Burgers,Both,Budget,430,12.0,2020-07-12
+BR067,Burger Barn,Bandra,Mumbai,Burgers,Both,Budget,420,9.0,2021-12-11
+BR068,Burger Barn,Powai,Mumbai,Burgers,Both,Budget,430,11.0,2023-06-08
+BR069,Green Bowl,Whitefield,Bengaluru,Healthy,Veg,Premium,640,9.0,2022-05-14
+BR070,Green Bowl,Andheri,Mumbai,Healthy,Veg,Premium,740,11.0,2023-05-03
+BR071,Green Bowl,Thane,Mumbai,Healthy,Veg,Premium,710,11.0,2023-05-28
+BR072,GREEN BOWL,Kothrud,Pune,Healthy,Veg,Premium,710,7.0,2019-10-19
+BR073,Coastal Curry House,Powai,Mumbai,Seafood,Non-Veg,Premium,900,17.0,2022-07-22
+BR074,Coastal Curry House,Adyar,Chennai,Seafood,Non-Veg,Premium,930,23.0,2019-07-19
+BR075,Coastal Curry House,T Nagar,Chennai,Seafood,Non-Veg,Premium,930,23.0,2022-06-08
+BR076,Coastal Curry House,Whitefield,Bengaluru,Seafood,Non-Veg,Premium,870,21.0,2023-06-23
+BR077,Coastal Curry House,Jayanagar,Bengaluru,Seafood,Non-Veg,Premium,890,21.0,2019-09-09
+BR078,Kerala Kitchen,Koramangala,Bengaluru,Kerala,Both,Mid-Range,450,16.0,2023-05-11
+BR079,Kerala Kitchen,Whitefield,Bangalore,Kerala,Both,Mid-Range,470,,2020-12-21
+BR080,Kerala Kitchen,T Nagar,Chennai,Kerala,Both,Mid-Range,460,15.0,2021-07-14
+BR081,Kerala Kitchen,OMR,Chennai,Kerala,Both,Mid-Range,480,13.0,2019-01-21
+BR082,Momo Mania,HSR Layout,Bengaluru,Momos,Both,Budget,260,7.0,2020-05-28
+BR083,Momo Mania,Indiranagar,Bangalore,Momos,Both,Budget,270,9.0,2022-08-15
+BR084,Momo Mania,Baner,pune,Momos,Both,Budget,230,10.0,2023-01-07
+BR085,Momo Mania,Madhapur,Hyderabad,Momos,Both,Budget,260,12.0,2019-01-25
+BR086,Rolls Corner,Thane,Bombay,Rolls & Wraps,Both,Budget,250,11.0,2022-10-25
+BR087,Rolls Corner,Baner,Pune,Rolls & Wraps,Both,Budget,260,10.0,2023-07-04
+BR088,Rolls Corner,Viman Nagar,Pune,Rolls & Wraps,Both,Budget,290,12.0,2023-04-27
+BR089,Rolls Corner,HSR Layout,Bengaluru,Rolls & Wraps,Both,Budget,290,7.0,2019-12-10
+BR090,Rolls Corner,OMR,Chennai,rolls & wraps,Both,Budget,270,11.0,2022-06-02
+BR091,Sweet Treats,Whitefield,Bengaluru,Desserts,Veg,Mid-Range,430,5.0,2021-11-13
+BR092,Sweet Treats,Marathahalli,Bengaluru,Desserts,Veg,Mid-Range,370,6.0,2020-10-01
+BR093,Sweet Treats,HSR Layout,Bengaluru,Desserts,Veg,Mid-Range,420,7.0,2023-07-25
+BR094,SWEET TREATS,Madhapur,HYDERABAD,Desserts,Veg,Mid-Range,410,9.0,2023-05-28
+BR095,Sweet Treats,Gachibowli,HYDERABAD,Desserts,Veg,Mid-Range,440,8.0,2021-02-23
+BR096,Sweet Treats,Anna Nagar,chennai,Desserts,Veg,Mid-Range,370,7.0,2023-05-31
+BR097,Sweet Treats,Bandra,Mumbai,Desserts,Veg,Mid-Range,410,7.0,2023-07-10
+BR098,Chai & Snacks Co.,HSR Layout,Bengaluru,Snacks,Veg,Budget,200,5.0,2023-04-14
+BR099,Chai & Snacks Co.,Madhapur,Hyderabad,Snacks,Veg,Budget,190,5.0,2020-08-19
+BR100, Chai & Snacks Co. ,Viman Nagar,Pune,Snacks,Veg,Budget,190,6.0,2020-08-05
+BR101,Chai & Snacks Co.,Hinjewadi,pune,Snacks,Veg,Budget,210,12.0,2021-07-22
+BR095,Sweet Treats,Gachibowli,HYDERABAD,Desserts,Veg,Mid-Range,440,8.0,2021-02-23
+BR069,Green Bowl,Whitefield,Bengaluru,Healthy,Veg,Premium,640,9.0,2022-05-14
